@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For REHAN 💖</title>
+
+<style>
+body {
+    background: #f8e7e7;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    padding-top: 50px;
+}
+h1 {
+    font-size: 3em;
+    color: #d14780;
+}
+p {
+    font-size: 1.3em;
+    color: #333;
+}
+.heart {
+    font-size: 5em;
+    cursor: pointer;
+    color: #e25555;
+}
+</style>
+</head>
+
+<body>
+
+<div class="heart" onclick="showMessage()">💖</div>
+<h1>Happy Valentine's Day REHAN!</h1>
+<p>Click on the heart above to see your message ❤️</p>
+
+<script>
+function showMessage() {
+    alert("I love you forever REHAN ❤️");
+}
+</script>
+
+</body>
+</html>
